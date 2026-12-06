@@ -423,7 +423,7 @@ Use `--artifact-dir /path/to/evidence` for a chosen location. Successful tempora
 consumer copies are removed; failed copies remain at the path printed in the error.
 Remove that printed temporary directory after investigating.
 
-The fixture's screenshot baseline uses macOS and Playwright 1.62.1. CI uses macos-14.
+The fixture's screenshot baseline uses macOS and Playwright 1.62.1. CI uses macos-15.
 Linux runs need their own reviewed baselines; do not overwrite macOS references.
 To deliberately update snapshots, first install the candidate tarball and build in
 `fixtures/site`, then run `npm run test:fixture -- --update-snapshots` and inspect the
