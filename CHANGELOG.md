@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.5
+
+- Keep surrounding whitespace out of footer social links, so their underline and highlight end at the label.
+
 ## 0.5.4
 
 - Disable likes gracefully when Firebase is not configured, instead of throwing a browser error.

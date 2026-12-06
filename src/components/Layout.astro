@@ -85,13 +85,7 @@ const { footer, site, head } = config;
           {footer.socials.map((social: SocialLink) => (
             <>
               {" · "}
-              <a
-                href={social.url}
-                class="link"
-                target={social.sameTab ? undefined : "_blank"}
-              >
-                {social.label}
-              </a>
+              <a href={social.url} class="link" target={social.sameTab ? undefined : "_blank"}>{social.label}</a>
             </>
           ))}
         </span>
